@@ -26,6 +26,7 @@
 
     <nav class="main-nav" aria-label="Navegação principal">
       <a href="#catalogo">Catálogo</a>
+      <a href="#sugestao">Sugira uma fragrância</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
     </nav>
@@ -214,6 +215,48 @@
       <a class="wa-btn" href="https://wa.me/5511946825288?text=Ol%C3%A1!%20Tenho%20interesse%20no%20perfume%20%22My%20Way%22%20(releitura)%20do%20cat%C3%A1logo." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></div>
   </div>
 </article>
+  </div>
+</section>
+
+<!-- ===================== SUGESTÃO DE FRAGRÂNCIA ===================== -->
+<section class="sugestao" id="sugestao">
+  <div class="sugestao-inner">
+    <div class="sugestao-head">
+      <p class="eyebrow">Atendimento personalizado</p>
+      <h2>Sugira uma fragrância</h2>
+      <p>Conte o que você gosta e vamos ajudar a encontrar uma fragrância para você.</p>
+    </div>
+
+    <form class="sugestao-form" action="mailto:sugestao@perfumesingular.com.br?subject=Sugest%C3%A3o%20de%20fragr%C3%A2ncia%20-%20Perfume%20Singular" method="post" enctype="text/plain">
+      <div class="sugestao-fields">
+        <div class="sugestao-field">
+          <label for="sugestao-nome">Seu nome</label>
+          <input id="sugestao-nome" name="Nome" type="text" autocomplete="name" required>
+        </div>
+        <div class="sugestao-field">
+          <label for="sugestao-email">Seu e-mail para retorno</label>
+          <input id="sugestao-email" name="Email" type="email" autocomplete="email" required>
+        </div>
+        <div class="sugestao-field sugestao-field-full">
+          <label for="sugestao-familia">Que família olfativa você prefere?</label>
+          <select id="sugestao-familia" name="Familia olfativa" required>
+            <option value="" selected disabled>Selecione uma opção</option>
+            <option>Floral</option>
+            <option>Amadeirada</option>
+            <option>Doce / Gourmand</option>
+            <option>Fresca / Aquática</option>
+            <option>Cítrica</option>
+            <option>Não sei, pode me surpreender</option>
+          </select>
+        </div>
+        <div class="sugestao-field sugestao-field-full">
+          <label for="sugestao-preferencias">O que você gosta em um perfume?</label>
+          <textarea id="sugestao-preferencias" name="Preferencias" rows="5" maxlength="1200" placeholder="Conte sobre notas, perfumes que já usa, ocasião ou aromas que prefere evitar." required></textarea>
+        </div>
+      </div>
+      <button class="btn btn-primary" type="submit">Enviar sugestão</button>
+      <p class="sugestao-note">Seu aplicativo de e-mail será aberto com a mensagem pronta para revisar e enviar. Se isso não acontecer, escreva para <a href="mailto:sugestao@perfumesingular.com.br">sugestao@perfumesingular.com.br</a>.</p>
+    </form>
   </div>
 </section>
 

@@ -498,6 +498,44 @@ img{ max-width: 100%; display: block; }
   font-size: 0.95rem;
 }
 
+/* Sugestões de fragrância */
+.sugestao{
+  padding: 5rem 1.5rem;
+  background: var(--bg-alt);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.sugestao-inner{ max-width: 760px; margin: 0 auto; }
+.sugestao-head{ margin-bottom: 2rem; text-align: center; }
+.sugestao-head h2{ font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+.sugestao-head > p:last-child{ margin-top: 1rem; color: var(--taupe); }
+.sugestao-form{
+  display: grid;
+  gap: 1.2rem;
+  padding: clamp(1.2rem, 4vw, 2rem);
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+}
+.sugestao-fields{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.sugestao-field{ display: flex; flex-direction: column; gap: .45rem; }
+.sugestao-field-full{ grid-column: 1 / -1; }
+.sugestao-field label{ color: var(--ivory); font-size: .82rem; }
+.sugestao-field input,
+.sugestao-field select,
+.sugestao-field textarea{
+  width: 100%;
+  padding: .75rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--ivory);
+  font: inherit;
+}
+.sugestao-field textarea{ min-height: 130px; resize: vertical; }
+.sugestao-form .btn{ justify-self: start; }
+.sugestao-note{ color: var(--taupe); font-size: .78rem; }
+.sugestao-note a{ color: var(--gold); text-decoration: underline; }
+
 /* =========================================================
    SOBRE
    ========================================================= */
@@ -602,6 +640,8 @@ img{ max-width: 100%; display: block; }
   .header-inner{ gap: .55rem; padding: .75rem; }
   .logo{ width: 112px; }
   .header-wa{ gap: .3rem; padding: .5rem .6rem; font-size: .72rem; }
+  .sugestao-fields{ grid-template-columns: 1fr; }
+  .sugestao-field-full{ grid-column: auto; }
   .hero{ min-height: 82vh; }
   .promo-card{ flex-basis: 240px; }
 }
