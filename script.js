@@ -6,6 +6,17 @@ document.addEventListener("DOMContentLoaded", () => {
     toggle.addEventListener("click", () => toggle.setAttribute("aria-expanded", header.classList.toggle("nav-open")));
     header.querySelectorAll(".main-nav a").forEach(a => a.addEventListener("click", () => header.classList.remove("nav-open")));
   }
+  const suggestionForm = document.getElementById("sugestaoForm");
+  if (suggestionForm) {
+    suggestionForm.addEventListener("submit", event => {
+      event.preventDefault();
+      const body = Array.from(new FormData(suggestionForm).entries())
+        .map(([label, value]) => `${label}: ${value}`)
+        .join("\r\n");
+      const subject = encodeURIComponent("Sugestão de fragrância - Perfume Singular");
+      window.location.href = `mailto:sugestao@perfumesingular.com.br?subject=${subject}&body=${encodeURIComponent(body)}`;
+    });
+  }
   const filters = document.getElementById("filters"), cards = document.querySelectorAll("#productGrid .product-card");
   if (filters) filters.addEventListener("click", e => {
     const b = e.target.closest(".filter-btn"); if (!b) return;
