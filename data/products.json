@@ -1,0 +1,181 @@
+{
+  "familias": {
+    "citrico": "Cítrico",
+    "floral": "Floral",
+    "amadeirado": "Amadeirado",
+    "doce": "Doce / Gourmand",
+    "fresco": "Fresco / Aquático"
+  },
+  "produtos": [
+    {
+      "slug": "bergamota-dourada",
+      "id": "perfume-01",
+      "nome": "Bergamota Dourada",
+      "familia": "citrico",
+      "tamanho": "100ml",
+      "preco": 259.9,
+      "precoPromo": 199.9,
+      "descricao": "Abertura vibrante para dias de sol e decisões rápidas.",
+      "notas": {
+        "topo": "Bergamota, limão siciliano",
+        "coracao": "Flor de laranjeira, gengibre",
+        "fundo": "Almíscar branco, cedro"
+      },
+      "imagem": "",
+      "novo": false
+    },
+    {
+      "slug": "veu-de-jasmim",
+      "id": "perfume-02",
+      "nome": "Véu de Jasmim",
+      "familia": "floral",
+      "tamanho": "100ml",
+      "preco": 329.9,
+      "precoPromo": null,
+      "descricao": "Floral denso, para quem entra na sala antes de falar.",
+      "notas": {
+        "topo": "Pera, bergamota",
+        "coracao": "Jasmim sambac, ylang-ylang",
+        "fundo": "Sândalo, baunilha"
+      },
+      "imagem": "",
+      "novo": true
+    },
+    {
+      "slug": "ambar-noturno",
+      "id": "perfume-03",
+      "nome": "Âmbar Noturno",
+      "familia": "amadeirado",
+      "tamanho": "100ml",
+      "preco": 379.9,
+      "precoPromo": null,
+      "descricao": "Quente e envolvente, feito para durar até o fim da noite.",
+      "notas": {
+        "topo": "Cardamomo, pimenta rosa",
+        "coracao": "Âmbar, oud",
+        "fundo": "Patchouli, couro"
+      },
+      "imagem": "",
+      "novo": false
+    },
+    {
+      "slug": "caramelo-fume",
+      "id": "perfume-04",
+      "nome": "Caramelo Fumê",
+      "familia": "doce",
+      "tamanho": "75ml",
+      "preco": 289.9,
+      "precoPromo": 239.9,
+      "descricao": "Doce com fundo defumado — não enjoa, surpreende.",
+      "notas": {
+        "topo": "Amêndoa, mandarina",
+        "coracao": "Caramelo, canela",
+        "fundo": "Fava tonka, fumaça de madeira"
+      },
+      "imagem": "",
+      "novo": false
+    },
+    {
+      "slug": "sal-e-mar-aberto",
+      "id": "perfume-05",
+      "nome": "Sal e Mar Aberto",
+      "familia": "fresco",
+      "tamanho": "100ml",
+      "preco": 249.9,
+      "precoPromo": null,
+      "descricao": "A sensação de vento com sal — leve, sem ser genérico.",
+      "notas": {
+        "topo": "Toranja, notas marinhas",
+        "coracao": "Sálvia, alecrim",
+        "fundo": "Âmbar cinza, almíscar"
+      },
+      "imagem": "",
+      "novo": false
+    },
+    {
+      "slug": "rosa-selvagem",
+      "id": "perfume-06",
+      "nome": "Rosa Selvagem",
+      "familia": "floral",
+      "tamanho": "100ml",
+      "preco": 349.9,
+      "precoPromo": null,
+      "descricao": "Rosa sem açúcar — mais terra do que buquê.",
+      "notas": {
+        "topo": "Framboesa, pimenta rosa",
+        "coracao": "Rosa búlgara, peônia",
+        "fundo": "Patchouli, musgo de carvalho"
+      },
+      "imagem": "",
+      "novo": false
+    },
+    {
+      "slug": "fumo-de-vetiver",
+      "id": "perfume-07",
+      "nome": "Fumo de Vetiver",
+      "familia": "amadeirado",
+      "tamanho": "100ml",
+      "preco": 359.9,
+      "precoPromo": null,
+      "descricao": "Seco, terroso, para quem prefere silêncio a fanfarra.",
+      "notas": {
+        "topo": "Bergamota, pimenta preta",
+        "coracao": "Vetiver, íris",
+        "fundo": "Tabaco, âmbar"
+      },
+      "imagem": "",
+      "novo": true
+    },
+    {
+      "slug": "baunilha-nua",
+      "id": "perfume-08",
+      "nome": "Baunilha Nua",
+      "familia": "doce",
+      "tamanho": "100ml",
+      "preco": 299.9,
+      "precoPromo": null,
+      "descricao": "Baunilha de verdade, sem virar sobremesa.",
+      "notas": {
+        "topo": "Leite de coco, pêra",
+        "coracao": "Baunilha bourbon, orquídea",
+        "fundo": "Fava tonka, almíscar"
+      },
+      "imagem": "",
+      "novo": false
+    },
+    {
+      "slug": "limao-e-sal-grosso",
+      "id": "perfume-09",
+      "nome": "Limão e Sal Grosso",
+      "familia": "citrico",
+      "tamanho": "100ml",
+      "preco": 229.9,
+      "precoPromo": null,
+      "descricao": "Cítrico direto ao ponto, ótimo para o dia a dia.",
+      "notas": {
+        "topo": "Limão siciliano, folha de figueira",
+        "coracao": "Manjericão, sal",
+        "fundo": "Vetiver, cedro"
+      },
+      "imagem": "",
+      "novo": false
+    },
+    {
+      "slug": "agua-de-chuva",
+      "id": "perfume-10",
+      "nome": "Água de Chuva",
+      "familia": "fresco",
+      "tamanho": "100ml",
+      "preco": 259.9,
+      "precoPromo": 219.9,
+      "descricao": "O cheiro do asfalto molhado, refinado.",
+      "notas": {
+        "topo": "Notas ozônicas, bergamota",
+        "coracao": "Violeta, chá verde",
+        "fundo": "Almíscar, madeira clara"
+      },
+      "imagem": "",
+      "novo": false
+    }
+  ]
+}

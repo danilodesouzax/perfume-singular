@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://perfumesingular.com.br/sitemap.xml
