@@ -365,6 +365,8 @@ img{ max-width: 100%; display: block; }
 .product-visual img{
   height: 100%; width: 100%; object-fit: cover;
 }
+.product-card .product-visual{ height: auto; aspect-ratio: 1; }
+.product-card .product-visual img{ object-fit: contain; }
 .bottle-icon{
   width: 74px;
   height: 140px;
