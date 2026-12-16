@@ -1,11 +1,15 @@
 # Perfume Singular — Catálogo
 
-Site estático gerado por `build.mjs` (Node 18+, sem dependências). Cada perfume ganha uma página própria para o Google.
+Site estático preparado por `build.mjs` (Node 18+, sem dependências). O script copia as páginas atuais para `dist/`, que é o conteúdo publicado.
 
 ## Editar conteúdo
-- `data/products.json` — famílias e perfumes (nome, preço, `precoPromo`, notas, `imagem`). O `slug` vira a URL em `/perfumes/<slug>/`.
-- `data/site.json` — nome, domínio, WhatsApp (DDI+DDD, só dígitos) e Instagram.
-- Fotos: coloque em `images/products/` (quadradas, ~800×800, WebP/JPG) e preencha `imagem`. Sem foto, aparece o frasco padrão.
+- `index.html` — página inicial e cartões do catálogo.
+- `perfumes/<slug>/index.html` — página individual de cada perfume.
+- `images/products/` — imagens usadas pelas páginas; atualize os caminhos nos HTMLs ao trocar fotos.
+- `style.css` e `script.js` — aparência e interações do site.
+- `CNAME` — domínio personalizado.
+
+Os arquivos em `data/` não são usados pelo build atual; edite as páginas HTML acima para alterar o catálogo publicado.
 
 ## Rodar local
 ```
@@ -14,4 +18,4 @@ npx serve dist
 ```
 
 ## Publicar
-Settings → Pages → Source: **GitHub Actions**. A cada push na `main`, o workflow roda o build e publica `dist/` (inclui `sitemap.xml`, `robots.txt` e o `CNAME`).
+Em Settings → Pages, selecione **GitHub Actions** como fonte. A cada push na `main`, o workflow prepara e publica `dist/`.
